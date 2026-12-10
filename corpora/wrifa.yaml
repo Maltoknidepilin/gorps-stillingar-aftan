@@ -6,6 +6,8 @@ mode:
     folder: stilar
   - name: MMG2026
     folder: stilar
+  - name: MMG2026v2
+    folder: stilar
 description:
   fao: <p>Stílar frá miðnámsskúlanæmingum í aldrinum 17–20 ár, sum vórðu samlaðir
     inn í 2016 í sambandi málvísindaliga gransking.</p>

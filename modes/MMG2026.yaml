@@ -1,8 +1,12 @@
 
 label:
-  eng: FMC-2026
-  fao: MMG-2026
-order: 1
+  eng: MMG-2026 v1
+  fao: MMG-2026 v1
+order: 2
+
+# Preserve downloads from the original snapshot when main moves to v2.
+publication:
+  revision: MMG-2026v1
 
 folders:
   uppslagsverk:

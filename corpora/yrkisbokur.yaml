@@ -2,10 +2,10 @@
 id: yrkisbokur
 lang: fao
 mode:
-  - name: default
-    folder: yrkis
-  - name: MMG2026
-    folder: yrkis
+- name: default
+  folder: yrkis
+- name: MMG2026
+  folder: yrkis
 description:
   fao: <p>Ymiskar yrkisbøkur um bókmentir, mál og kirkjusøgu. Í Korp verða setningarnir
     blandaðir tilvildarliga.</p>

@@ -23,7 +23,7 @@ title:
   eng: Social Services
 download_allowed: true
 availability_status: free
-download_url: https://huggingface.co/datasets/Setur/MMG-2026/tree/main/public_sector_information/social_services
+download_url: https://huggingface.co/datasets/Setur/MMG-2026/tree/MMG-2026v1/public_sector_information/social_services
 within:
   - value: s
     label:

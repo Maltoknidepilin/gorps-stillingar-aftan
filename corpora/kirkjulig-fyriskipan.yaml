@@ -6,6 +6,8 @@ mode:
     folder: logir
   - name: MMG2026
     folder: logir
+  - name: MMG2026v2
+    folder: logir
 description:
   eng: <p>This corpus is part of the MMG Law Collection and contains Faroese legal
     documents from logir.fo, cleaned and linguistically annotated for searching.</p>

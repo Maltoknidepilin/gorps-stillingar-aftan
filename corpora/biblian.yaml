@@ -6,6 +6,8 @@ mode:
     folder: atrunadur
   - name: MMG2026
     folder: atrunadur
+  - name: MMG2026v2
+    folder: atrunadur
 description:
   eng: <p>Victor Danielsen’s translation of all 66 books of the Bible, first published
     in full in 1949. The website text is the revision from 2017. Collected from biblian.fo.</p>

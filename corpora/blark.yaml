@@ -4,6 +4,7 @@ lang: fao
 mode:
   - name: default
   - name: MMG2026
+  - name: MMG2026v2
 description:
   eng: |-
     <p><a href="https://aclanthology.org/2022.lrec-1.495/">BLARK</a> is the Faroese background-text corpus in the Basic Language Resource Kit, collected for language technology and especially automatic speech recognition.</p>

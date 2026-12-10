@@ -1,0 +1,8 @@
+label:
+  fao: Sending
+  eng: Programme group
+order: 6
+extended_component: structServiceSelect
+opts:
+  is: "="
+  is_not: "!="

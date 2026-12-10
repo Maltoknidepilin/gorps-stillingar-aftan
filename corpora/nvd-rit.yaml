@@ -6,6 +6,8 @@ mode:
     folder: tidarrit
   - name: MMG2026
     folder: tidarrit
+  - name: MMG2026v2
+    folder: tidarrit
 description:
   fao: <p>Rit frá Náttúruvísindadeildini úr <a href="https://github.com/giellalt/corpus-fao/tree/24114d249815c638827f570f851bb72599797660/converted/science/setur">GiellaLT</a>.
     Partar eru OCR-lesnir uttan rættlestur. Í Korp verða setningarnir blandaðir tilvildarliga.</p>

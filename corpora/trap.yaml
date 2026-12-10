@@ -6,6 +6,8 @@ mode:
     folder: uppslagsverk
   - name: MMG2026
     folder: uppslagsverk
+  - name: MMG2026v2
+    folder: uppslagsverk
 description:
   fao: <p>Føroyskar greinir frá Trap Føroyum. Í Korp verða setningarnir blandaðir
     tilvildarliga.</p>

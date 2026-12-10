@@ -23,7 +23,7 @@ title:
   eng: Data Protection Authority
 download_allowed: true
 availability_status: free
-download_url: https://huggingface.co/datasets/Setur/MMG-2026/tree/main/public_sector_information/data_protection_authority
+download_url: https://huggingface.co/datasets/Setur/MMG-2026/tree/MMG-2026v1/public_sector_information/data_protection_authority
 within:
   - value: s
     label:

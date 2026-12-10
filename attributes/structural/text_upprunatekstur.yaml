@@ -1,0 +1,9 @@
+label:
+  fao: Upprunatekstur
+  eng: Original text
+# Source-language text is metadata, outside the Faroese token stream.
+pattern: <%- val %>
+show_in_context: true
+hide_extended: true
+hide_compare: true
+hide_statistics: true

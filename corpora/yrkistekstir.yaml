@@ -6,6 +6,8 @@ mode:
     folder: yrkis
   - name: MMG2026
     folder: yrkis
+  - name: MMG2026v2
+    folder: yrkis
 description:
   eng: <p>Different nonfiction texts, including studies and reports. In Korp, the
     sentences are shuffled.</p>

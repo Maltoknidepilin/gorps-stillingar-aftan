@@ -6,6 +6,8 @@ mode:
     folder: uppslagsverk
   - name: MMG2026
     folder: uppslagsverk
+  - name: MMG2026v2
+    folder: uppslagsverk
 description:
   eng: <p>Texts from the Faroese Wikipedia. The corpus uses the dump dated 2 November
     2025 and is therefore not a complete copy of the live Wikipedia; articles may

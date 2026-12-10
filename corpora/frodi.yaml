@@ -6,6 +6,8 @@ mode:
     folder: yrkis
   - name: MMG2026
     folder: yrkis
+  - name: MMG2026v2
+    folder: yrkis
 description:
   eng: <p>Articles and extracts from Frøði through <a href="https://github.com/giellalt/corpus-fao/tree/24114d249815c638827f570f851bb72599797660/converted/science/frodi">GiellaLT</a>
     and the <a href="https://frodskaparfelag.fo/frodi/frodi-utgavur/">Faroese Academy

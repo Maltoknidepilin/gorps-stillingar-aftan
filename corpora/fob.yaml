@@ -6,6 +6,8 @@ mode:
     folder: uppslagsverk
   - name: MMG2026
     folder: uppslagsverk
+  - name: MMG2026v2
+    folder: uppslagsverk
 description:
   eng: <p>Definitions, examples, example explanations and notes from the Faroese Dictionary.
     Each phrase of at least two words is included here with its headword and sense

@@ -26,7 +26,7 @@ title:
   eng: Curricula
 download_allowed: true
 availability_status: free
-download_url: https://huggingface.co/datasets/Setur/MMG-2026/tree/main/public_sector_information/curricula
+download_url: https://huggingface.co/datasets/Setur/MMG-2026/tree/MMG-2026v1/public_sector_information/curricula
 within:
   - value: s
     label:

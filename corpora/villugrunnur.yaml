@@ -6,6 +6,8 @@ mode:
     folder: stilar
   - name: MMG2026
     folder: stilar
+  - name: MMG2026v2
+    folder: stilar
 description:
   fao: <p>Villugrunnur er ein málgrunnur við skeivum og rættaðum teksti. Tað var Uni
     Johannesen, sum byrjaði upp á villugrunnin í sambandi við masterritgerð sína í

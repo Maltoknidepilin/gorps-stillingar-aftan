@@ -6,6 +6,8 @@ mode:
     folder: uppslagsverk
   - name: MMG2026
     folder: uppslagsverk
+  - name: MMG2026v2
+    folder: uppslagsverk
 description:
   eng: <p>Faroese examples, collocations, idioms, explanations, verb + particle constructions
     and translations from the ISLEX release of 11 February 2026. Dates indicate when

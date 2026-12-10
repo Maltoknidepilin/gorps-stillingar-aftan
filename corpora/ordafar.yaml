@@ -6,6 +6,8 @@ mode:
     folder: tidarrit
   - name: MMG2026
     folder: tidarrit
+  - name: MMG2026v2
+    folder: tidarrit
 description:
   fao: <p>Málsligar viðmerkingar og ráð úr Orðafari hjá Føroysku málnevndini (1986–2002).
     Í Korp verða setningarnir blandaðir tilvildarliga.</p>

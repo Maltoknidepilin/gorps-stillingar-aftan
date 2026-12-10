@@ -6,6 +6,8 @@ mode:
     folder: atrunadur
   - name: MMG2026
     folder: atrunadur
+  - name: MMG2026v2
+    folder: atrunadur
 description:
   fao: <p>Føroyska King James-bíblian í týðing eftir Sjúrð Højgaard. Fyrsta heildarútgávan
     kom í 2015. Vevtekstur úr FKJ2 (2024) er nýttur har hann er tøkur; ískoyti úr

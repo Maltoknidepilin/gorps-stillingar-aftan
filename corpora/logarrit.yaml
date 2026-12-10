@@ -6,6 +6,8 @@ mode:
     folder: tidarrit
   - name: MMG2026
     folder: tidarrit
+  - name: MMG2026v2
+    folder: tidarrit
 description:
   eng: <p>Articles from the Faroese Law Review through <a href="https://github.com/giellalt/corpus-fao/tree/24114d249815c638827f570f851bb72599797660/converted/science/logarrit">GiellaLT</a>.
     In Korp, the sentences are shuffled.</p>

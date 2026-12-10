@@ -6,6 +6,8 @@ mode:
     folder: bundid-mal
   - name: MMG2026
     folder: bundid-mal
+  - name: MMG2026v2
+    folder: bundid-mal
 description:
   fao: <p>Talgild útgáva av Føroya kvæði. Savnið fevnir um 336 uppskriftir av 140
     kvæðum.</p>

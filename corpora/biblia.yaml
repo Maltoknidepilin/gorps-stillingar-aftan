@@ -6,6 +6,8 @@ mode:
     folder: atrunadur
   - name: MMG2026
     folder: atrunadur
+  - name: MMG2026v2
+    folder: atrunadur
 description:
   fao: <p>Bíblia í týðing eftir Jákup Dahl og Kristian Osvald Viderø við 66 bókum
     úr Gamla og Nýggja testamenti. Nýggja Testamenti kom út í 1937 og øll Bíblian

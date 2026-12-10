@@ -6,6 +6,8 @@ mode:
     folder: tidarrit
   - name: MMG2026
     folder: tidarrit
+  - name: MMG2026v2
+    folder: tidarrit
 description:
   fao: <p>Tekstir úr Fróðskaparriti, tiknir úr PDF-fílum. Eldri tekstir eru OCR-lisnir
     uttan rættlestur og kunnu tí innihalda villur.</p>

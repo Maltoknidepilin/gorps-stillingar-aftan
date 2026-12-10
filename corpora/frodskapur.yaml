@@ -6,6 +6,8 @@ mode:
     folder: yrkis
   - name: MMG2026
     folder: yrkis
+  - name: MMG2026v2
+    folder: yrkis
 description:
   eng: <p>Faroese scientific texts from <a href="https://ojs.setur.fo/index.php/frodskapur">Fróðskapur
     Books</a>. In Korp, the sentences are shuffled.</p>

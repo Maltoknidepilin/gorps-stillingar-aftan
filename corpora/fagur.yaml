@@ -4,6 +4,7 @@ lang: fao
 mode:
   - name: default
   - name: MMG2026
+  - name: MMG2026v2
 description:
   fao: <p>Ymiskar skaldsøgur og barna- og ungdómsbøkur úr <a href="https://github.com/giellalt/corpus-fao-orig/tree/8006d88e5ec33797ad2f633e58b216e16f22fa36/ficti/prose">GiellaLT</a>.
     Tilfarið er bronglað í bitum við í mesta lagi 500 orðum, har 10 % av bitunum verða

@@ -6,6 +6,8 @@ mode:
     folder: atrunadur
   - name: MMG2026
     folder: atrunadur
+  - name: MMG2026v2
+    folder: atrunadur
 description:
   fao: <p>Evangelium Sankta Matthæussa í týðing eftir Johan Hendrik Schrøter frá 1823,
     týtt úr donskum. Stavsetingin er lagað til í <a href="https://github.com/einarfs/farpahc">FarPaHC</a>;

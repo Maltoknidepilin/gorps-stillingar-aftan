@@ -23,7 +23,7 @@ title:
   eng: Vangin – Public Service Portal
 download_allowed: true
 availability_status: free
-download_url: https://huggingface.co/datasets/Setur/MMG-2026/tree/main/public_sector_information/vangin_public_service_portal
+download_url: https://huggingface.co/datasets/Setur/MMG-2026/tree/MMG-2026v1/public_sector_information/vangin_public_service_portal
 within:
   - value: s
     label:

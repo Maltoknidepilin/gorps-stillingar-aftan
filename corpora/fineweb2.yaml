@@ -4,6 +4,7 @@ lang: fao
 mode:
   - name: default
   - name: MMG2026
+  - name: MMG2026v2
 description:
   fao: <p>Hesin málgrunnurin er eitt úrval av føroyskum nettekstum úr <a href="https://arxiv.org/abs/2506.20920">FineWeb
     2</a>, sum er gjørt úr <a href="https://commoncrawl.org/overview">Common Crawl</a>-tilfari (2013-2024),

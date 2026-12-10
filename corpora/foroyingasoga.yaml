@@ -4,6 +4,7 @@ lang: fao
 mode:
   - name: default
   - name: MMG2026
+  - name: MMG2026v2
 description:
   eng: '<p>Johan Hendrik Schrøter''s translation of the Faroese saga, published by
     C. C. Rafn in 1832. Electronic source: <a href="https://github.com/giellalt/corpus-fao-orig/blob/8006d88e5ec33797ad2f633e58b216e16f22fa36/ficti/prose/bok_foersaga.txt">GiellaLT</a>.

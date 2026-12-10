@@ -6,6 +6,8 @@ mode:
     folder: logir
   - name: MMG2026
     folder: logir
+  - name: MMG2026v2
+    folder: logir
 description:
   fao: <p>Hesin málgrunnurin er partur av Lógasavninum í MMG og fevnir um føroysk
     rættarskjøl úr logir.fo, sum eru reinsað og málsliga frámerkt til leiting.</p>

@@ -23,7 +23,7 @@ title:
   eng: Strandfaraskip Landsins – Public Transport
 download_allowed: true
 availability_status: free
-download_url: https://huggingface.co/datasets/Setur/MMG-2026/tree/main/public_sector_information/strandfaraskip_landsins_public_transport
+download_url: https://huggingface.co/datasets/Setur/MMG-2026/tree/MMG-2026v1/public_sector_information/strandfaraskip_landsins_public_transport
 within:
   - value: s
     label:

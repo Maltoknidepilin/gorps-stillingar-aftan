@@ -4,6 +4,7 @@ lang: fao
 mode:
   - name: default
   - name: MMG2026
+  - name: MMG2026v2
 description:
   eng: |-
     <p>Historical texts from 1273–1479. Source spelling is preserved; illegible passages are displayed as […].</p>

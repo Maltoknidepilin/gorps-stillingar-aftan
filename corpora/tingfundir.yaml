@@ -6,6 +6,8 @@ mode:
     folder: talad-mal
   - name: MMG2026
     folder: talad-mal
+  - name: MMG2026v2
+    folder: talad-mal
 description:
   fao: '<p>Tingfundir úr <a href="https://huggingface.co/datasets/davidilag/FPSC">FPSC</a>
     (Faroese Parliament Speech Corpus), eftir Dávid í Lág, Barbaru Scalvini, Carlos
