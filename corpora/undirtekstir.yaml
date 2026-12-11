@@ -4,10 +4,10 @@ lang: fao
 mode:
   - name: MMG2026v2
 description:
-  fao: <p>Føroyskir undirtekstir frá Kringvarpi Føroya til tíðindasendingar, heimildarsendingar
-    og annað sjónvarpstilfar. </p>
   eng: <p>Faroese subtitles supplied by Kringvarp Føroya for news, documentaries and
     other television programmes.</p>
+  fao: <p>Føroyskir undirtekstir frá Kringvarpi Føroya til tíðindasendingar, heimildarsendingar
+    og annað sjónvarpstilfar. </p>
 license:
   fao: <a href="https://logir.fo/Logtingslog/30-fra-30-04-2015-um-upphavsraett">Sitat
     sambært upphavsrættarlógini § 22</a>
@@ -34,11 +34,11 @@ struct_attributes:
   - text_heiti:
       preset: text_heiti
       order: 1
-      pattern: >-
-        <% var href = struct_attrs.text_leinki; var safe = false;
-        try { var url = new URL(href); safe = ["http:", "https:"].includes(url.protocol) && !url.username && !url.password; } catch (e) {}
-        if (safe) { %><a href="<%- href %>" target="_blank" rel="noopener noreferrer"><%- val %></a><% }
-        else { %><%- val %><% } %>
+      pattern: <% var href = struct_attrs.text_leinki; var safe = false; try { var
+        url = new URL(href); safe = ["http:", "https:"].includes(url.protocol) &&
+        !url.username && !url.password; } catch (e) {} if (safe) { %><a href="<%-
+        href %>" target="_blank" rel="noopener noreferrer"><%- val %></a><% } else
+        { %><%- val %><% } %>
   - text_hovundur:
       preset: text_hovundur
       order: 3
@@ -48,7 +48,7 @@ struct_attributes:
   - text_dagfesting:
       preset: text_dagfesting
       order: 2
-  - text_kelduvevur:
+  - text_utgevari:
       preset: text_utgevari
       order: 8
   - text_leinki:
